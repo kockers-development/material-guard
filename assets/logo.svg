@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <!-- Outer M3 Extra Large container (28dp feel, >=10% margin) -->
+  <rect x="14" y="14" width="100" height="100" rx="28" fill="#1B212C" stroke="#4F94FF" stroke-opacity="0.45" stroke-width="2" />
+
+  <!-- Subtle 8dp alignment keylines -->
+  <g stroke="#A8C8FF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="3 4">
+    <line x1="34" y1="24" x2="34" y2="104" />
+    <line x1="94" y1="24" x2="94" y2="104" />
+    <line x1="24" y1="34" x2="104" y2="34" />
+    <line x1="24" y1="94" x2="104" y2="94" />
+  </g>
+
+  <!-- Concentric inner tonal card (R_inner = 28 - 16 = 12) -->
+  <rect x="30" y="30" width="68" height="68" rx="12" fill="#242C3A" stroke="#4F94FF" stroke-opacity="0.35" stroke-width="1.5" />
+
+  <!-- M3 geometric emblem: stylized M + alignment dot -->
+  <path
+    d="M42 82V46L64 68L86 46V82"
+    stroke="#4F94FF"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="64" cy="44" r="5" fill="#5FC98A" />
+</svg>

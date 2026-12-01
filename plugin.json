@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "material-guard",
+  "displayName": "Material Guard",
+  "version": "1.0.0",
+  "description": "Проверяет UI-вёрстку и стили на соответствие Google Material Design 3 (сетка 4/8dp, шкала скруглений, выравнивание и зоны нажатия 48dp) через хук PreInvocation и скилл /material.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Kockers Development",
+    "url": "https://github.com/kockers-development"
+  },
+  "homepage": "https://github.com/kockers-development/material-guard",
+  "repository": "https://github.com/kockers-development/material-guard",
+  "license": "MIT",
+  "skills": "skills",
+  "hooks": "hooks.json",
+  "keywords": [
+    "plugin",
+    "hook",
+    "rules",
+    "antigravity",
+    "material",
+    "m3"
+  ]
+}

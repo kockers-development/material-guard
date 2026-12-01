@@ -1,0 +1,16 @@
+{
+  "name": "@kockers-development/material-guard",
+  "version": "1.0.0",
+  "description": "Хук и скилл для Antigravity: проверяет отступы, сетку 4/8dp, скругления, зоны нажатия и выравнивание по стандарту Google Material Design 3",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run build && npm test"
+  }
+}
